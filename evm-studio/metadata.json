@@ -1,0 +1,6 @@
+{
+  "name": "EVM Studio",
+  "description": "Professional Solidity IDE, local EVM blockchain explorer, zero-API-key security auditor, code doctor, gas tracker, and desktop-ready smart contract studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
