@@ -75,7 +75,7 @@
 - **Node.js** 18+ (20+ recommended)
 - **npm** 9+
 
-### IF you don't want to create software then you can download ready  to use software in release saction which have 2 software 1st setup software and 2nd full bundle software
+# IF you don't want to create software then you can download ready  to use software in release saction which have 2 software 1st setup software and 2nd full bundle software
 
 # Note:- This exe software is made for window If you want to use in linux then follow then intructions in below
 
